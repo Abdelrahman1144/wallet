@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/icon.png" alt="Wallet icon" width="96">
+
 ![wallet](docs/banner.png)
 
 An Android app with a right-to-left Arabic interface to keep your documents and cards on your phone only.
@@ -8,7 +10,7 @@ An Android app with a right-to-left Arabic interface to keep your documents and 
 
 ![release](https://img.shields.io/github/v/release/Abdelrahman1144/wallet?color=2563eb&label=release) ![downloads](https://img.shields.io/github/downloads/Abdelrahman1144/wallet/total?color=16a34a&label=downloads) ![platform](https://img.shields.io/badge/platform-Android-3ddc84?logo=android&logoColor=white) ![stars](https://img.shields.io/github/stars/Abdelrahman1144/wallet?style=flat&color=eab308) ![encryption](https://img.shields.io/badge/encryption-AES-GCM-7c3aed) ![OCR](https://img.shields.io/badge/OCR-AR%20%2B%20EN-e11d48) ![lock](https://img.shields.io/badge/lock-fingerprint-0d9488)
 
-[✨ Features](#-features--المميزات) · [📊 Overview](#-overview--نظرة-عامة) · [📥 Install](#-install--التثبيت) · [🧩 Notes](#-notes--ملاحظات)
+[✨ Features](#-features--المميزات) · [📊 Overview](#-overview--نظرة-عامة) · [🖼️ Screenshots](#️-screenshots--لقطات-الشاشة) · [📥 Install](#-install--التثبيت) · [🧩 Notes](#-notes--ملاحظات)
 
 </div>
 
@@ -25,6 +27,18 @@ An Android app with a right-to-left Arabic interface to keep your documents and 
 ## 📊 Overview / نظرة عامة
 
 ![overview](docs/overview.png)
+
+## 🖼️ Screenshots / لقطات الشاشة
+
+<div align="center">
+
+| Home / الرئيسية | Document / الوثيقة | Details / التفاصيل | Types / الأنواع | Settings / الإعدادات |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/01-home.jpg" width="170"> | <img src="docs/screenshots/02-document.jpg" width="170"> | <img src="docs/screenshots/03-document-details.jpg" width="170"> | <img src="docs/screenshots/04-document-types.jpg" width="170"> | <img src="docs/screenshots/05-settings.jpg" width="170"> |
+
+</div>
+
+All data in these screenshots is sample data. / كل البيانات في هذه اللقطات بيانات تجريبية.
 
 ## 📥 Install / التثبيت
 
